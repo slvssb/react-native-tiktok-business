@@ -23,14 +23,16 @@
     "@slvssb/react-native-tiktok-business",
     "ReactNativeTiktokBusiness"
   ],
-  "repository": "https://github.com/slvssb/react-native-tiktok-business",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/slvssb/react-native-tiktok-business.git"
+  },
   "bugs": {
     "url": "https://github.com/slvssb/react-native-tiktok-business/issues"
   },
   "author": "Selva <slvssb08@gmail.com> (https://github.com/slvssb)",
   "license": "MIT",
   "homepage": "https://github.com/slvssb/react-native-tiktok-business#readme",
-  "dependencies": {},
   "devDependencies": {
     "@types/react": "~18.3.12",
     "expo-module-scripts": "^4.0.2",
